@@ -5,6 +5,8 @@ Makes sessions easy to spot in the Claude desktop app sidebar. Each session's na
 - **Status:** 🟡 working (with time, e.g. `🟡 4m`), 🟠 waiting for you, ✅ finished, 🔴 stopped or failed
 - **Icon for what the session works on**, from words in its name: 📺 TV, 🤖 Android, 🍎 iPhone, 💻 Mac, 🚗 car, 📻 radio, 💳 payments, 🛡️ security, … When the name has none of them, the session gets its project's icon (🦊, 🐙, …), picked once per project folder (worktrees count as their repo).
 
+![The Claude desktop sidebar with session-badges: status marks, working time and topic icons (demo sessions)](docs/sidebar.png)
+
 Example: `🟡 12m 📻 Radio screen for CarPlay` while working, `✅ 📻 Radio screen for CarPlay` when done.
 
 ## Commands
