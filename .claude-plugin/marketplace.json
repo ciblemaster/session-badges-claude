@@ -1,0 +1,14 @@
+{
+  "name": "session-badges",
+  "owner": {
+    "name": "ciblemaster"
+  },
+  "plugins": [
+    {
+      "name": "session-badges",
+      "source": "./",
+      "description": "Status, working time and a topic or project icon in front of each Claude desktop session's name."
+    }
+  ],
+  "description": "Status and topic icons in front of Claude desktop session names."
+}

@@ -1,0 +1,31 @@
+{
+  "name": "session-badges",
+  "version": "0.4.0",
+  "license": "MIT",
+  "description": "Puts a project icon and a working/waiting/done mark in front of each session's sidebar name in the Claude desktop app.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "icons": {
+      "type": "string",
+      "title": "Your own icons",
+      "description": "Words in a session's name or folder, then its icon; entries split by ';'. Example: game|unity=🎮; flutter=🦋",
+      "default": ""
+    },
+    "clearDoneAfterMinutes": {
+      "type": "number",
+      "title": "Clear ✅ after (minutes)",
+      "description": "Take the ✅ off a finished session you have already looked at after this many minutes idle. 0 keeps it.",
+      "default": 30
+    },
+    "showWorkingTime": {
+      "type": "boolean",
+      "title": "Show working time",
+      "description": "Show how long a session has been working, e.g. 🟡 4m.",
+      "default": true
+    }
+  },
+  "author": {
+    "name": "ciblemaster"
+  },
+  "repository": "https://github.com/ciblemaster/session-badges-claude"
+}
